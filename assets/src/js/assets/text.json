@@ -1,0 +1,49 @@
+{
+  "app": {
+    "name": "Proxypal",
+    "tagline": "Admin panel"
+  },
+  "login": {
+    "title": "Admin login",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in..."
+  },
+  "admin": {
+    "section_customers": "Customers",
+    "create": "Create customer",
+    "empty": "No customers yet",
+    "loading": "Loading..."
+  },
+  "customer": {
+    "field_username": "Username",
+    "field_subdomain": "Subdomain",
+    "field_token": "Token",
+    "field_created": "Created",
+    "delete": "Delete",
+    "copy_token": "Copy token",
+    "copied": "Copied!"
+  },
+  "modal_create": {
+    "title": "New customer",
+    "subtitle": "Leave subdomain blank to default to username",
+    "username_label": "Username",
+    "subdomain_label": "Subdomain",
+    "subdomain_placeholder": "Optional",
+    "submit": "Create",
+    "submitting": "Creating...",
+    "cancel": "Cancel"
+  },
+  "modal_detail": {
+    "title": "Customer",
+    "close": "Close",
+    "delete_confirm": "Delete this customer?"
+  },
+  "common": {
+    "logout": "Log out",
+    "request_failed": "Request failed",
+    "theme_to_light": "Switch to light",
+    "theme_to_dark": "Switch to dark"
+  }
+}

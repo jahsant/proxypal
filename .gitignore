@@ -1,0 +1,14 @@
+# secrets — never commit
+assets/certs/
+tunnelagent/proxypalagent_config.json
+deploy.sh
+
+# database + state
+database/db.sql
+database/db.sql-*
+database/backups/
+
+# build output
+node_modules/
+proxypal
+tunnelagent/proxypalagent

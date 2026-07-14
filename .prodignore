@@ -1,0 +1,12 @@
+database/db.sql
+database/db.sql-*
+database/backups/
+node_modules/
+modules/
+tunnelagent/
+assets/src/
+
+database/db.sql
+database/db.sql-shm
+database/db.sql-wal
+assets/certs/
